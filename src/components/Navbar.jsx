@@ -16,6 +16,7 @@ const Navbar = ({ activeSection }) => {
     { id: 'biografia', label: 'Biografia' },
     { id: 'poetica', label: 'Poetica' },
     { id: 'opere', label: 'Opere' },
+    { id: 'analisi', label: 'Approfondimento' },
     { id: 'conclusione', label: 'Conclusione' },
   ];
 
